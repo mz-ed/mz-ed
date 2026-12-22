@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Zarifi Mohamed Abdelhadi — Full Stack Developer, AI Engineer, Systems Designer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06281e">
+        <animate attributeName="stop-color" values="#06281e;#0a2e22;#06281e" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#241108">
+        <animate attributeName="stop-color" values="#241108;#331a0a;#241108" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#e7c08a"/>
+      <stop offset="100%" stop-color="#d96f32"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#10b981" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="240" fill="url(#bg)"/>
+  <rect width="900" height="240" fill="url(#grid)"/>
+  <rect x="0" y="0" width="900" height="5" fill="url(#accent)"/>
+  <rect x="0" y="235" width="900" height="5" fill="url(#accent)"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#10b981" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 8">
+    <path d="M-10 205 H520 L560 165 H910">
+      <animate attributeName="stroke-dashoffset" from="140" to="0" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-10 38 H330 L370 78 H910" stroke="#d97706" stroke-opacity="0.5">
+      <animate attributeName="stroke-dashoffset" from="0" to="140" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#10b981">
+    <circle cx="560" cy="165" r="5"><animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="370" cy="78" r="5" fill="#d97706"><animate attributeName="r" values="7;4;7" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="790" cy="48" r="4" opacity="0.8"><animate attributeName="opacity" values="0.25;1;0.25" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="196" r="4" fill="#e7c08a"><animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- deco code glyphs -->
+  <g font-family="monospace" font-size="15" fill="#c9d1d9" opacity="0.75" filter="url(#glow)">
+    <text x="742" y="128">&lt;/&gt;</text>
+    <text x="682" y="160" fill="#10b981">{ }</text>
+    <text x="790" y="98" fill="#d97706">_AI</text>
+    <text x="58" y="66" fill="#10b981" opacity="0.8">0x</text>
+  </g>
+
+  <g text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="450" y="98" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="1">Zarifi Mohamed Abdelhadi</text>
+    <rect x="270" y="118" width="360" height="4" rx="2" fill="url(#accent)"/>
+    <text x="450" y="158" font-size="20" font-weight="600" fill="#e7c08a" letter-spacing="3">FULL STACK DEVELOPER · AI ENGINEER</text>
+    <text x="450" y="188" font-size="15" fill="#9fb3a8" letter-spacing="5">SYSTEMS DESIGNER — BOUMERDÈS, ALGERIA</text>
+  </g>
+</svg>

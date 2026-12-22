@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Zarifi Mohamed Abdelhadi
+<img src="./assets/banner.svg" alt="Zarifi Mohamed Abdelhadi — Full Stack Developer · AI Engineer · Systems Designer" width="100%">
 
-### Full Stack Developer & AI Engineer — Systems Designer
+<img src="./assets/typing.svg" alt="Full Stack Developer · AI Engineer · Systems Designer" width="560">
 
 ![Status](https://img.shields.io/badge/Status-Looking%20for%20a%20PFE%20Opportunity-10B981?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Location-Boumerd%C3%A8s%2C%20Algeria-D97706?style=for-the-badge)
@@ -20,6 +20,103 @@
 - 🔭 Currently looking for a **Final Year Project (PFE) opportunity**
 - 💼 Experience in network infrastructure, IT security, and satellite communications
 - 🌍 Arabic *(native)* · English *(professional, ~90%)* · French *(working proficiency, ~60%)*
+
+### ⌨️ Same Engineer, Three Dialects
+
+One profile, expressed as data, as a schema, and as a type system:
+
+<details>
+<summary><b>🗂️ <code>profile.json</code></b> — the data</summary>
+
+```json
+{
+  "developer": "Zarifi Mohamed Abdelhadi",
+  "title": "Full Stack Developer & AI Engineer — Systems Designer",
+  "location": "Boumerdès, Algeria",
+  "education": {
+    "degree": "5th-year State Engineer, Computer Science (Software Engineering)",
+    "university": "University M'Hamed Bougara, Boumerdès",
+    "period": "2022–2027"
+  },
+  "status": "seeking_pfe_opportunity",
+  "focus": ["distributed-systems", "ml-pipelines", "microservices", "graphics", "embedded-iot"],
+  "languages": ["Arabic (native)", "English (~90%)", "French (~60%)"],
+  "contact": {
+    "github": "https://github.com/mz-ed",
+    "linkedin": "https://www.linkedin.com/in/m-zarifi",
+    "kaggle": "https://www.kaggle.com/mohamedzarifi",
+    "email": "mohamedzarifi12@gmail.com"
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>🛢️ <code>profile.sql</code></b> — the schema</summary>
+
+```sql
+CREATE TABLE engineer (
+    id         SERIAL PRIMARY KEY,
+    name       TEXT NOT NULL DEFAULT 'Zarifi Mohamed Abdelhadi',
+    title      TEXT NOT NULL DEFAULT 'Full Stack Developer & AI Engineer — Systems Designer',
+    location   TEXT NOT NULL DEFAULT 'Boumerdès, Algeria',
+    status     TEXT NOT NULL DEFAULT 'seeking_pfe_opportunity',
+    focus      TEXT[] NOT NULL DEFAULT ARRAY['distributed systems','ML pipelines','microservices','embedded/IoT']
+);
+
+INSERT INTO engineer (name, title, location, status)
+VALUES ('Zarifi Mohamed Abdelhadi',
+        'Full Stack Developer & AI Engineer — Systems Designer',
+        'Boumerdès, Algeria',
+        'seeking_pfe_opportunity');
+
+SELECT name, title, focus FROM engineer;
+-- Zarifi Mohamed Abdelhadi | Full Stack Developer & AI Engineer — Systems Designer | {distributed systems,ML pipelines,microservices,embedded/IoT}
+```
+
+</details>
+
+<details>
+<summary><b>🦀 <code>profile.rs</code></b> — the type system</summary>
+
+```rust
+enum Status { SeekingPfe, Building, Shipping }
+
+struct Profile {
+    name: &'static str,
+    title: &'static str,
+    focus: Vec<&'static str>,
+    status: Status,
+}
+
+impl Profile {
+    fn new() -> Self {
+        Self {
+            name: "Zarifi Mohamed Abdelhadi",
+            title: "Full Stack Developer & AI Engineer — Systems Designer",
+            focus: vec!["distributed systems", "ML pipelines", "microservices", "graphics", "embedded/IoT"],
+            status: Status::SeekingPfe,
+        }
+    }
+    fn ship(&self) {
+        println!("{} — {}\nfocus: {:?}", self.name, self.title, self.focus);
+    }
+}
+
+fn main() {
+    Profile::new().ship();
+}
+```
+
+</details>
+
+```bash
+$ whoami
+zarifi-mohamed-abdelhadi
+$ ./profile --status
+5th-year State Engineer · seeking a PFE opportunity · Boumerdès, Algeria
+```
 
 ---
 
@@ -75,6 +172,44 @@
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 `Agile / Scrum`
+
+---
+
+### 🏗️ How My Systems Fit Together
+
+```mermaid
+flowchart LR
+    subgraph Client["Clients"]
+        WEB["Next.js / React"]
+        MOB["Kotlin · Jetpack Compose"]
+    end
+    subgraph API["API Layer"]
+        A1["FastAPI"]
+        A2["NestJS · Django · Spring Boot"]
+    end
+    subgraph Async["Async Backbone"]
+        Q["Redis Queue · Kafka"]
+    end
+    subgraph Compute["Compute"]
+        W["Celery Workers"]
+        SB["Isolated Sandbox"]
+        ML["ML / CV Pipelines"]
+    end
+    subgraph Data["Data"]
+        PG[("PostgreSQL")]
+        MG[("MongoDB · Redis")]
+    end
+    WEB --> A1 & A2
+    MOB --> A2
+    A1 & A2 --> Q --> W
+    W --> SB & ML
+    A1 & A2 --> PG & MG
+    W --> PG & MG
+    classDef api fill:#06281e,stroke:#10b981,color:#eafff5;
+    classDef data fill:#241108,stroke:#d97706,color:#fff3e6;
+    class A1,A2 api;
+    class PG,MG data;
+```
 
 ---
 
@@ -136,6 +271,14 @@ Selected work on [Kaggle](https://www.kaggle.com/mohamedzarifi):
 ---
 
 <div align="center">
+
+## 📊 GitHub at a Glance
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=mz-ed&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=10B981&amp;icon_color=D97706&amp;text_color=c9d1d9" alt="mz-ed GitHub stats" width="480">
+</div>
+
+<div align="center"><img src="./assets/divider.svg" alt="" width="90%"></div>
 
 ## 📬 Contact
 
