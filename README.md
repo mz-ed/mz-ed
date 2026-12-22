@@ -173,43 +173,6 @@ $ ./profile --status
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 `Agile / Scrum`
 
----
-
-### 🏗️ How My Systems Fit Together
-
-```mermaid
-flowchart LR
-    subgraph Client["Clients"]
-        WEB["Next.js / React"]
-        MOB["Kotlin · Jetpack Compose"]
-    end
-    subgraph API["API Layer"]
-        A1["FastAPI"]
-        A2["NestJS · Django · Spring Boot"]
-    end
-    subgraph Async["Async Backbone"]
-        Q["Redis Queue · Kafka"]
-    end
-    subgraph Compute["Compute"]
-        W["Celery Workers"]
-        SB["Isolated Sandbox"]
-        ML["ML / CV Pipelines"]
-    end
-    subgraph Data["Data"]
-        PG[("PostgreSQL")]
-        MG[("MongoDB · Redis")]
-    end
-    WEB --> A1 & A2
-    MOB --> A2
-    A1 & A2 --> Q --> W
-    W --> SB & ML
-    A1 & A2 --> PG & MG
-    W --> PG & MG
-    classDef api fill:#06281e,stroke:#10b981,color:#eafff5;
-    classDef data fill:#241108,stroke:#d97706,color:#fff3e6;
-    class A1,A2 api;
-    class PG,MG data;
-```
 
 ---
 
